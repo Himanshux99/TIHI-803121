@@ -18,3 +18,4 @@
 
 ### Phase 3: CNNs & Crop Disease
 - [x] Day 9: Spatial Feature Extraction with CNNs
+- [x] Day 10: Deep Vision Architectures & ResNet
