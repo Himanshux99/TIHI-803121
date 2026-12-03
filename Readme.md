@@ -10,7 +10,11 @@
 - [x] Day 3: Classification Fundamentals
 - [x] Day 4: Model Evaluation & Regularization
 
-### Phase 2: Deep Learning and 
+### Phase 2: Deep Learning and PyTorch
 - [x] Day 5: Intoduction to PyTorch & Tensors
 - [x] DAY 6: Multi-Layer Perceptrons (MLPs)
 - [x] DAY 7: Advanced Training Techniques
+- [x] DAY 8: PyTorch Data Pipelines
+
+### Phase 3: CNNs & Crop Disease
+- [x] Day 9: Spatial Feature Extraction with CNNs
