@@ -19,3 +19,5 @@
 ### Phase 3: CNNs & Crop Disease
 - [x] Day 9: Spatial Feature Extraction with CNNs
 - [x] Day 10: Deep Vision Architectures & ResNet
+- [x] Day 11: Transfer Learning & Data Augmentation
+- [x] Day 12: Imbalanced Data & Advanced Metrics
